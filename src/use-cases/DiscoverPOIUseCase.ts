@@ -1,21 +1,26 @@
 import { IPoiRepository } from '../domain/repositories/IPoiRepository';
+import { IProgressRepository } from '../domain/repositories/IProgressRepository';
 import { ILocationService } from '../domain/repositories/ILocationService';
 import { calculateDistanceInMeters } from '../domain/utils/distanceCalculator';
 
+export const DISCOVERY_RADIUS_METERS = 25;
+
 export class DiscoverPOIUseCase {
   constructor(
-    private readonly repository: IPoiRepository,
-    private readonly location: ILocationService
+    private readonly pois: IPoiRepository,
+    private readonly progress: IProgressRepository,
+    private readonly location: ILocationService,
+    private readonly now: () => Date = () => new Date()
   ) {}
 
-  async execute(poiId: string): Promise<number> {
-    const poi = await this.repository.getById(poiId);
+  async execute(userId: string, poiId: string): Promise<number> {
+    const poi = await this.pois.getById(poiId);
 
     if (!poi) {
       throw new Error('Nie znaleziono punktu POI.');
     }
 
-    if (poi.isDiscovered) {
+    if (await this.progress.hasDiscovered(userId, poiId)) {
       throw new Error('Ten punkt został już odkryty.');
     }
 
@@ -28,15 +33,17 @@ export class DiscoverPOIUseCase {
       poi.coordinates.longitude
     );
 
-    if (distance > 25) {
+    if (distance > DISCOVERY_RADIUS_METERS) {
       throw new Error(
-        'Podejdź bliżej obiektu (wymagane <= 25m).'
+        `Podejdź bliżej obiektu (wymagane <= ${DISCOVERY_RADIUS_METERS} m).`
       );
     }
 
-    await this.repository.save({
-      ...poi,
-      isDiscovered: true,
+    await this.progress.addDiscovery({
+      userId,
+      poiId,
+      xpGained: poi.xpReward,
+      discoveredAt: this.now().toISOString(),
     });
 
     return poi.xpReward;
