@@ -23,5 +23,5 @@ export function calculateDistanceInMeters(
     Math.sqrt(1 - a)
   );
 
-  return Math.round(R * c);
+  return R * c;
 }
