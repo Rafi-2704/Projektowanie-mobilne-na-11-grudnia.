@@ -70,6 +70,16 @@ export const MIGRATIONS: readonly Migration[] = [
       );
     `,
   },
+  {
+    version: 2,
+    description: 'Metadane aplikacji (np. data ostatniego importu przystanków)',
+    sql: `
+      CREATE TABLE IF NOT EXISTS app_meta (
+        key   TEXT PRIMARY KEY NOT NULL,
+        value TEXT NOT NULL
+      );
+    `,
+  },
 ];
 
 export const LATEST_SCHEMA_VERSION: number =
