@@ -17,6 +17,5 @@ export interface POI {
   category: POICategory;
   coordinates: Coordinates;
   xpReward: number;
-  isDiscovered: boolean;
   createdAt: string;
 }
