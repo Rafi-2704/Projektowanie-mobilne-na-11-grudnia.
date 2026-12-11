@@ -1,4 +1,5 @@
 import { User } from '../../domain/entities/User';
+import { LoginTakenError } from '../../domain/errors/AuthErrors';
 import { IUserRepository } from '../../domain/repositories/IUserRepository';
 import { getDb } from '../db/Database';
 
@@ -9,18 +10,11 @@ interface UserRow {
   created_at: string;
 }
 
-export class LoginTakenError extends Error {
-  constructor(login: string) {
-    super(`Login "${login}" jest już zajęty.`);
-    this.name = 'LoginTakenError';
-  }
-}
+// Re-exported for existing imports; the error itself belongs to the domain.
+export { LoginTakenError };
 
 function isUniqueLoginViolation(error: unknown): boolean {
-  return (
-    error instanceof Error &&
-    error.message.includes('UNIQUE constraint failed: users.login')
-  );
+  return error instanceof Error && error.message.includes('UNIQUE constraint failed: users.login');
 }
 
 export class SqliteUserRepository implements IUserRepository {
@@ -31,7 +25,7 @@ export class SqliteUserRepository implements IUserRepository {
       await db.runAsync(
         `INSERT INTO users (id, login, password_hash, created_at)
          VALUES (?, ?, ?, ?)`,
-        [user.id, user.login, passwordHash, user.createdAt]
+        [user.id, user.login, passwordHash, user.createdAt],
       );
     } catch (error: unknown) {
       // Login uniqueness is enforced by the DB (UNIQUE constraint), preventing
@@ -43,15 +37,13 @@ export class SqliteUserRepository implements IUserRepository {
     }
   }
 
-  async findByLogin(
-    login: string
-  ): Promise<{ user: User; passwordHash: string } | null> {
+  async findByLogin(login: string): Promise<{ user: User; passwordHash: string } | null> {
     const db = await getDb();
     const row = await db.getFirstAsync<UserRow>(
       `SELECT id, login, password_hash, created_at
        FROM users
        WHERE login = ?`,
-      [login]
+      [login],
     );
 
     if (!row) {

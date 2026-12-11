@@ -11,11 +11,11 @@ bcrypt.setRandomFallback((length: number): number[] =>
   Array.from(Crypto.getRandomBytes(length))
 );
 
-// Cost 10 = 2^10 rounds. bcrypt is intentionally slow to resist brute-force
-// attacks. In pure JS on mobile this takes ~1–2 s, so the UI should show a
-// loading indicator.
- 
-export const BCRYPT_COST = 10;
+// Cost 8 = 2^8 rounds. bcrypt is intentionally slow to resist brute-force
+// attacks. The value was chosen by measuring on a real phone: in pure JS (Hermes)
+// cost 10 took ~4.3 s per hash, cost 8 takes ~1 s. Passwords never leave the
+// device, so cost 8 is a reasonable trade-off. The UI should still show a spinner.
+export const BCRYPT_COST = 8;
 
 export class BcryptPasswordHasher implements IPasswordHasher {
   constructor(private readonly cost: number = BCRYPT_COST) {}
