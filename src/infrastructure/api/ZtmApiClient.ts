@@ -2,7 +2,13 @@ import { Departure, Disruption, Stop } from '../../domain/entities/Transit';
 
 const STOPS_URL = 'https://ckan.multimediagdansk.pl/dataset/c24aa637-3619-4dc2-a171-a23eec8f2172/resource/4c4025f0-01bf-41f7-a39f-d156d201b82b/download/stops.json';
 const DEPARTURES_URL = 'https://ckan2.multimediagdansk.pl/departures';
-const DISRUPTIONS_URL = 'https://files.cloudgdansk.pl/d/otwarte-dane/ztm/bsk.json?v=2';
+/*
+ * ZTM dispatcher messages shown on stop displays (TRISTAR system).
+ * The "current situation" resource (files.cloudgdansk.pl/.../bsk.json) is not used:
+ * that server sends an incomplete TLS certificate chain, which Android rejects
+ * ("Trust anchor for certification path not found") — verified on a device.
+ */
+const DISRUPTIONS_URL = 'https://ckan2.multimediagdansk.pl/displayMessages';
 
 const REQUEST_TIMEOUT_MS = 10_000;
 const STOPS_TIMEOUT_MS = 30_000; // Stops file is several MB.
@@ -116,32 +122,43 @@ function stripHtml(html: string): string {
     .trim();
 }
 
-/** bsk.json?v=2: { metadata, count, results: [{ title, summary, content, publishFrom, publishTo, ... }] } */
+/**
+ * displayMessages: { lastUpdate, displaysMsg: [{ displayCode, displayName, messagePart1,
+ * messagePart2, startDate, endDate, msgType, ... }] }.
+ * The same message is usually shown on several displays, so entries with identical
+ * text and validity are merged into one disruption listing all affected stops.
+ */
 export function parseDisruptions(json: unknown): Disruption[] {
-  if (!isObject(json) || !Array.isArray(json.results)) {
-    throw new Error('Nieprawidłowy format komunikatów TRISTAR');
+  if (!isObject(json) || !Array.isArray(json.displaysMsg)) {
+    throw new Error('Nieprawidłowy format komunikatów TRISTAR (displayMessages)');
   }
 
-  const result: Disruption[] = [];
-  for (const raw of json.results) {
+  const grouped = new Map<string, Disruption & { stops: Set<string> }>();
+  for (const raw of json.displaysMsg) {
     if (!isObject(raw)) continue;
-    const title = asString(raw.title);
-    if (title === null) continue;
+    const text = [asString(raw.messagePart1), asString(raw.messagePart2)]
+      .map((part) => (part === null ? '' : stripHtml(part)))
+      .filter((part) => part !== '')
+      .join(' ');
+    if (text === '') continue;
 
-    const validFrom = asString(raw.publishFrom);
-    const summary = asString(raw.summary);
-    const content = asString(raw.content);
+    const validFrom = asString(raw.startDate);
+    const validTo = asString(raw.endDate);
+    const id = `${text}|${validFrom ?? ''}|${validTo ?? ''}`;
+    const stopName = asString(raw.displayName);
 
-    result.push({
-      // The API does not provide an ID — build a deterministic key from date and title.
-      id: `${validFrom ?? ''}|${title}`,
-      title: stripHtml(title),
-      body: stripHtml(summary ?? content ?? ''),
-      validFrom,
-      validTo: asString(raw.publishTo),
-    });
+    let entry = grouped.get(id);
+    if (!entry) {
+      entry = { id, title: text, body: '', validFrom, validTo, stops: new Set<string>() };
+      grouped.set(id, entry);
+    }
+    if (stopName) entry.stops.add(stopName.trim());
   }
-  return result;
+
+  return [...grouped.values()].map(({ stops, ...disruption }) => ({
+    ...disruption,
+    body: stops.size > 0 ? `Przystanki: ${[...stops].sort().join(', ')}` : '',
+  }));
 }
 
 // ---------- Client ----------

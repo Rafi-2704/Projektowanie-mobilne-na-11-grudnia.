@@ -1,10 +1,5 @@
 import { BoundingBox } from '../../domain/entities/BoundingBox';
-import {
-  CachedResult,
-  Departure,
-  Disruption,
-  Stop,
-} from '../../domain/entities/Transit';
+import { CachedResult, Departure, Disruption, Stop } from '../../domain/entities/Transit';
 import { ITransitRepository } from '../../domain/repositories/ITransitRepository';
 import { ZtmApiClient, parseDepartures } from '../api/ZtmApiClient';
 import { getDb } from '../db/Database';
@@ -14,6 +9,7 @@ export const STOPS_MAX_AGE_MS = 7 * 24 * 60 * 60 * 1000;
 
 const META_STOPS_IMPORTED_AT = 'stops_imported_at';
 const META_DISRUPTIONS_FETCHED_AT = 'disruptions_fetched_at';
+const META_LAST_STOP_ID = 'last_stop_id';
 
 interface StopRow {
   stop_id: number;
@@ -30,9 +26,17 @@ interface DisruptionRow {
   valid_to: string | null;
 }
 
+function describeError(error: unknown): string {
+  return error instanceof Error ? error.message : String(error);
+}
+
+/** No fresh data and nothing cached. The message keeps the original cause (e.g. TLS/HTTP error). */
 export class OfflineNoDataError extends Error {
-  constructor(what: string) {
-    super(`Brak połączenia i brak zapisanych danych: ${what}.`);
+  constructor(what: string, cause?: unknown) {
+    super(
+      `Brak aktualnych i zapisanych danych: ${what}.` +
+        (cause === undefined ? '' : ` Przyczyna: ${describeError(cause)}`),
+    );
     this.name = 'OfflineNoDataError';
   }
 }
@@ -46,7 +50,7 @@ export class OfflineNoDataError extends Error {
 export class SqliteTransitRepository implements ITransitRepository {
   constructor(
     private readonly api: ZtmApiClient = new ZtmApiClient(),
-    private readonly now: () => Date = () => new Date()
+    private readonly now: () => Date = () => new Date(),
   ) {}
 
   // ---------- Stops ----------
@@ -59,7 +63,7 @@ export class SqliteTransitRepository implements ITransitRepository {
       `SELECT stop_id, name, lat, lng FROM stops
        WHERE lat BETWEEN ? AND ?
          AND lng BETWEEN ? AND ?`,
-      [box.minLat, box.maxLat, box.minLng, box.maxLng]
+      [box.minLat, box.maxLat, box.minLng, box.maxLng],
     );
     return rows.map((row) => ({
       stopId: row.stop_id,
@@ -87,7 +91,7 @@ export class SqliteTransitRepository implements ITransitRepository {
     await this.saveStops(stops);
   }
 
-  // 2,500+ stops: one transaction and one prepared statement. 
+  // 2,500+ stops: one transaction and one prepared statement.
   private async saveStops(stops: Stop[]): Promise<void> {
     const db = await getDb();
     const importedAt = this.now().toISOString();
@@ -99,7 +103,7 @@ export class SqliteTransitRepository implements ITransitRepository {
          ON CONFLICT (stop_id) DO UPDATE SET
            name = excluded.name,
            lat  = excluded.lat,
-           lng  = excluded.lng`
+           lng  = excluded.lng`,
       );
       try {
         for (const stop of stops) {
@@ -116,7 +120,7 @@ export class SqliteTransitRepository implements ITransitRepository {
       await txn.runAsync(
         `INSERT INTO app_meta (key, value) VALUES (?, ?)
          ON CONFLICT (key) DO UPDATE SET value = excluded.value`,
-        [META_STOPS_IMPORTED_AT, importedAt]
+        [META_STOPS_IMPORTED_AT, importedAt],
       );
     });
   }
@@ -136,19 +140,19 @@ export class SqliteTransitRepository implements ITransitRepository {
            ON CONFLICT (stop_id) DO UPDATE SET
              payload    = excluded.payload,
              fetched_at = excluded.fetched_at`,
-          [stopId, JSON.stringify({ departures }), fetchedAt]
+          [stopId, JSON.stringify({ departures }), fetchedAt],
         );
       } catch {
         // A failed cache write must not block displaying fresh data.
       }
       return { data: departures, fetchedAt, isStale: false };
-    } catch {
+    } catch (error: unknown) {
       const row = await db.getFirstAsync<{ payload: string; fetched_at: string }>(
         'SELECT payload, fetched_at FROM departures_cache WHERE stop_id = ?',
-        [stopId]
+        [stopId],
       );
       if (!row) {
-        throw new OfflineNoDataError('odjazdy z tego przystanku');
+        throw new OfflineNoDataError('odjazdy z tego przystanku', error);
       }
       const cached: unknown = JSON.parse(row.payload);
       return {
@@ -176,25 +180,25 @@ export class SqliteTransitRepository implements ITransitRepository {
             `INSERT OR IGNORE INTO disruptions
                (id, title, body, valid_from, valid_to, fetched_at)
              VALUES (?, ?, ?, ?, ?, ?)`,
-            [item.id, item.title, item.body, item.validFrom, item.validTo, fetchedAt]
+            [item.id, item.title, item.body, item.validFrom, item.validTo, fetchedAt],
           );
         }
         await txn.runAsync(
           `INSERT INTO app_meta (key, value) VALUES (?, ?)
            ON CONFLICT (key) DO UPDATE SET value = excluded.value`,
-          [META_DISRUPTIONS_FETCHED_AT, fetchedAt]
+          [META_DISRUPTIONS_FETCHED_AT, fetchedAt],
         );
       });
 
       return { data: disruptions, fetchedAt, isStale: false };
-    } catch {
+    } catch (error: unknown) {
       // Empty table can mean "no disruptions" — we distinguish this by the last fetch timestamp.
       const fetchedAt = await this.getMeta(META_DISRUPTIONS_FETCHED_AT);
       if (!fetchedAt) {
-        throw new OfflineNoDataError('komunikaty o utrudnieniach');
+        throw new OfflineNoDataError('komunikaty o utrudnieniach', error);
       }
       const rows = await db.getAllAsync<DisruptionRow>(
-        'SELECT id, title, body, valid_from, valid_to FROM disruptions ORDER BY valid_from DESC'
+        'SELECT id, title, body, valid_from, valid_to FROM disruptions ORDER BY valid_from DESC',
       );
       return {
         data: rows.map((row) => ({
@@ -210,13 +214,45 @@ export class SqliteTransitRepository implements ITransitRepository {
     }
   }
 
+  // ---------- Last used stop ----------
+  // Indoors and offline the phone often cannot get a GPS fix at all. Remembering the
+  // last stop lets the app still show its cached departures in that situation.
+
+  async rememberLastStop(stopId: number): Promise<void> {
+    const db = await getDb();
+    await db.runAsync(
+      `INSERT INTO app_meta (key, value) VALUES (?, ?)
+       ON CONFLICT (key) DO UPDATE SET value = excluded.value`,
+      [META_LAST_STOP_ID, String(stopId)],
+    );
+  }
+
+  async getLastStop(): Promise<Stop | null> {
+    const value = await this.getMeta(META_LAST_STOP_ID);
+    if (value === null) {
+      return null;
+    }
+    const db = await getDb();
+    const row = await db.getFirstAsync<StopRow>(
+      'SELECT stop_id, name, lat, lng FROM stops WHERE stop_id = ?',
+      [Number(value)],
+    );
+    return row
+      ? {
+          stopId: row.stop_id,
+          name: row.name,
+          coordinates: { latitude: row.lat, longitude: row.lng },
+        }
+      : null;
+  }
+
   // ---------- Metadata ----------
 
   private async getMeta(key: string): Promise<string | null> {
     const db = await getDb();
     const row = await db.getFirstAsync<{ value: string }>(
       'SELECT value FROM app_meta WHERE key = ?',
-      [key]
+      [key],
     );
     return row?.value ?? null;
   }
