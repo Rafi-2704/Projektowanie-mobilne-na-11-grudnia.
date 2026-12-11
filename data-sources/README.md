@@ -27,7 +27,12 @@ Ręczne uzupełnianie lub zgadywanie współrzędnych dawałoby dane niemożliwe
 
 ## Pomniki przyrody – przetwarzanie
 
-Plik: `pomniki-przyrody-2018.csv` (oryginalny XLSX zapisany jako CSV, treść bez zmian).
+Plik: `pomniki-przyrody-2018.csv` (oryginalny XLSX zapisany jako CSV).
+
+Jedyna różnica względem XLSX: w 12 komórkach kolumny „Numer Pomnika Przyrody” Excel
+zamienił numery w formacie `numer-rok` na daty (format `mmm-yy`, np. `1-2011` → 1.01.2011).
+Przy konwersji przywrócono je do postaci `1-2011` … `12-2018`, zgodnej z niezmienionymi
+komórkami `13-2018` i `14-2018`.
 Kolumny: Lp. drzewa, Lp. pomnika przyrody, Numer Pomnika Przyrody, Nazwa polska,
 Nazwa łacińska, Dzielnica, Położenie, Szczegóły położenia, Położenie na mapie.
 
