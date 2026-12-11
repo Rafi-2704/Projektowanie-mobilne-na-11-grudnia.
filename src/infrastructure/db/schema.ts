@@ -1,8 +1,8 @@
- // SQLite database schema for EventScout / CityQuest.
- 
- // Each migration increments `PRAGMA user_version` by 1.
- // Do NOT modify released migrations — append new entries for schema changes.
- 
+// SQLite database schema for EventScout / CityQuest.
+
+// Each migration increments `PRAGMA user_version` by 1.
+// Do NOT modify released migrations — append new entries for schema changes.
+
 export interface Migration {
   version: number;
   description: string;
@@ -80,7 +80,23 @@ export const MIGRATIONS: readonly Migration[] = [
       );
     `,
   },
+  {
+    version: 3,
+    description: 'Zapisane miejsca per użytkownik (relacja 1:N users → saved_pois)',
+    sql: `
+      CREATE TABLE IF NOT EXISTS saved_pois (
+        user_id  TEXT NOT NULL REFERENCES users (id) ON DELETE CASCADE,
+        poi_id   TEXT NOT NULL REFERENCES pois (id) ON DELETE CASCADE,
+        saved_at TEXT NOT NULL,
+        PRIMARY KEY (user_id, poi_id)
+      );
+      -- Lists for one user use the primary key prefix (user_id); this index serves
+      -- the reverse lookup and the ON DELETE CASCADE from pois.
+      CREATE INDEX IF NOT EXISTS idx_saved_pois_poi ON saved_pois (poi_id);
+      -- Earlier UI kept a global list as JSON in app_meta; it had no owner, so it is dropped.
+      DELETE FROM app_meta WHERE key = 'saved_poi_ids';
+    `,
+  },
 ];
 
-export const LATEST_SCHEMA_VERSION: number =
-  MIGRATIONS[MIGRATIONS.length - 1]?.version ?? 0;
+export const LATEST_SCHEMA_VERSION: number = MIGRATIONS[MIGRATIONS.length - 1]?.version ?? 0;
