@@ -1,1 +1,1 @@
-# Projektowanie-mobilne-na-11-grudnia.
+# Projektowanie-mobilne-na-11-grudnia
