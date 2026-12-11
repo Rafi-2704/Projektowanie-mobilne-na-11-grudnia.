@@ -1,0 +1,2033 @@
+{
+  "version": "096d7c2b3ee8",
+  "pois": [
+    {
+      "id": "pomnik-121",
+      "name": "Dąb szypułkowy – Oliwa",
+      "description": "Pomnik przyrody nr 121. Polanki 125 – teren parku koło pałacyku (po zachodniej stronie), oddz. 52 f.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.405467,
+        "longitude": 18.55755
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-122",
+      "name": "Cis pospolity – Śródmieście",
+      "description": "Pomnik przyrody nr 122. 3 Maja – nad torami kolejowymi naprzeciw parkingu obok Urzędu Miasta.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.349933,
+        "longitude": 18.642067
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-133",
+      "name": "Głaz narzutowy “Diabelski kamień” – Oliwa",
+      "description": "Pomnik przyrody nr 133. Leśnictwo Renuszewo, oddz. 112 d.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.39305,
+        "longitude": 18.50995
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-389",
+      "name": "Buk pospolity – Oliwa",
+      "description": "Pomnik przyrody nr 389. Polanki 117 – za szpitalem przy pałacu.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.393717,
+        "longitude": 18.563183
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-390",
+      "name": "Platan klonolistny – Oliwa",
+      "description": "Pomnik przyrody nr 390. Polanki 117 – przy pałacu od strony wjazdu.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.393167,
+        "longitude": 18.56325
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-392",
+      "name": "Dąb szypułkowy – Oliwa",
+      "description": "Pomnik przyrody nr 392. Polanki 117 – za szpitalem przy pałacu.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.391667,
+        "longitude": 18.56465
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-394",
+      "name": "Lipa drobnolistna – Oliwa",
+      "description": "Pomnik przyrody nr 394. Polanki 117 – za szpitalem przy pałacu.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.3925,
+        "longitude": 18.5628
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-402",
+      "name": "Buk pospolity – Wrzeszcz",
+      "description": "Pomnik przyrody nr 402. Lasy Komunalne, oddz. 40 c – przy drodze leśnej na skraju lasu, ok. 20 m od przejścia.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.376867,
+        "longitude": 18.5988
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-403",
+      "name": "Dąb szypułkowy – Wrzeszcz",
+      "description": "Pomnik przyrody nr 403. Lasy Komunalne, oddz. 40 c – na granicy lasu przy drodze ok. 50 m od ul. Matki Polki.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.376017,
+        "longitude": 18.6013
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-405",
+      "name": "Buk pospolity – Wrzeszcz",
+      "description": "Pomnik przyrody nr 405. Lasy Komunalne, oddz. 40 c – na skraju lasu przy parkanie III LO.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.376333,
+        "longitude": 18.595783
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-409",
+      "name": "Buk pospolity – Wrzeszcz",
+      "description": "Pomnik przyrody nr 409. Lasy Komunalne, oddz. 48 – 50 m od ścieżki prowadzącej do ul. Do Studzienki.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.367867,
+        "longitude": 18.604483
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-410",
+      "name": "Dąb szypułkowy – Wrzeszcz",
+      "description": "Pomnik przyrody nr 410. Lasy Komunalne, oddz. 48 i – przy drodze prowadzącej do stacji przekaźnikowej (50 m od masztu).",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.3677,
+        "longitude": 18.602733
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-413",
+      "name": "Topola czarna – Śródmieście",
+      "description": "Pomnik przyrody nr 413. Powstańców Warszawskich – park /naprzeciw Szpitala Kolejowego, wejścia do przychodni.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.352213,
+        "longitude": 18.636323
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-422",
+      "name": "Buk pospolity – Wrzeszcz",
+      "description": "Pomnik przyrody nr 422. Lasy Komunalne, oddz. 47 b.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.372733,
+        "longitude": 18.604167
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-423",
+      "name": "Dąb szypułkowy – Wrzeszcz",
+      "description": "Pomnik przyrody nr 423. Lasy Komunalne, oddz. 48 i – na wysokości stacji przekaźnikowej, na wschód od ogrodzenia.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.366833,
+        "longitude": 18.602567
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-428",
+      "name": "Głaz narzutowy – Wrzeszcz",
+      "description": "Pomnik przyrody nr 428. Lasy Komunalne, oddz. 35d – Przy skrzyżowaniu ul. Abrahama i linii oodz. 35 i 36.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.387155,
+        "longitude": 18.563444
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-444",
+      "name": "Cis pospolity – Wrzeszcz",
+      "description": "Pomnik przyrody nr 444. Lasy Komunalne, oddz. 40 a – ul. Jaśkowa Dolina 8, rośnie w obrębie ogrodzenia Instytutu Łączności.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.3753,
+        "longitude": 18.603883
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-445",
+      "name": "Buk pospolity – Wrzeszcz",
+      "description": "Pomnik przyrody nr 445. Lasy Komunalne, oddz. 40 c – rośnie w odległości 8 m od drogi spacerowej od ul. Jaśkowa Dolina.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.371917,
+        "longitude": 18.596467
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-451",
+      "name": "Lipa srebrzysta – Wrzeszcz",
+      "description": "Pomnik przyrody nr 451. Al. Zwycięstwa – Al. Zwycięstwa, pomiędzy ul. Skłodowskiej-Curie -Smoluchowskiego.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.3675,
+        "longitude": 18.631283
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-457",
+      "name": "Tulipanowiec amerykański – Oliwa",
+      "description": "Pomnik przyrody nr 457. Cystersów – zieleniec przed Kurią Biskupią.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.410417,
+        "longitude": 18.557967
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-459",
+      "name": "Modrzew europejski – Oliwa",
+      "description": "Pomnik przyrody nr 459. Leśnictwo Matemblewo, oddz. 150 a.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.388483,
+        "longitude": 18.494483
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-466",
+      "name": "Lipa drobnolistna – Wrzeszcz",
+      "description": "Pomnik przyrody nr 466. Do Studzienki 3 b – na terenie Przedszkola Nr 4 (10 od budynku, przy wejściu).",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.36755,
+        "longitude": 18.6109
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-467",
+      "name": "Klon jawor – Wrzeszcz",
+      "description": "Pomnik przyrody nr 467. Do Studzienki – na zapleczu DS. nr 2 UG (między budynkiem 34 DS. a budynkiem.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.368317,
+        "longitude": 18.610917
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-468",
+      "name": "Grab pospolity – Wrzeszcz",
+      "description": "Pomnik przyrody nr 468. Do Studzienki / Sobieskiego – obok Przedszkola Nr 4.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.367233,
+        "longitude": 18.611333
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-481",
+      "name": "Jarząb szwedzki – Wrzeszcz",
+      "description": "Pomnik przyrody nr 481. Sobieskiego 18 – na zapleczu budynku Instytutu Chemii UG. W parku na skarpie.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.36635,
+        "longitude": 18.6143
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-482",
+      "name": "Lipa amerykańska – Wrzeszcz",
+      "description": "Pomnik przyrody nr 482. Sobieskiego 18 – na zapleczu budynku Instytutu Chemii UG (około 100 m na południe).",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.36635,
+        "longitude": 18.6143
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-488",
+      "name": "Miłorząb japoński – Wrzeszcz",
+      "description": "Pomnik przyrody nr 488. Jaśkowa Dolina 27 – za ogrodzeniem, 5 m od chodnika, na posesji.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.3735,
+        "longitude": 18.602183
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-498",
+      "name": "Brzoza brodawkowata – Wrzeszcz",
+      "description": "Pomnik przyrody nr 498. Al. Zwycięstwa – park im. Steffensa (w pobliżu hali sportowej PG).",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.36875,
+        "longitude": 18.632217
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-499",
+      "name": "Platan klonolistny – Wrzeszcz",
+      "description": "Pomnik przyrody nr 499. Al. Zwycięstwa – park im. Steffensa.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.36345,
+        "longitude": 18.640217
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-500",
+      "name": "Buk pospolity odm. czerwonolistna – Wrzeszcz",
+      "description": "Pomnik przyrody nr 500. Jaśkowa Dolina 44.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.373456,
+        "longitude": 18.604744
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-501",
+      "name": "Wiąz szypułkowy – Wrzeszcz",
+      "description": "Pomnik przyrody nr 501. Jaśkowa Dolina 68-72 – na terenie posesji(przy drodze prowadzącej do nr 68).",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.3731,
+        "longitude": 18.6025
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-502",
+      "name": "Głaz narzutowy – Wrzeszcz",
+      "description": "Pomnik przyrody nr 502. Lasy Komunalne, oddz. 48 w.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.367067,
+        "longitude": 18.599967
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-503",
+      "name": "Buk pospolity odm. czerwonolistna – Wrzeszcz",
+      "description": "Pomnik przyrody nr 503. Jaśkowa Dolina 50 – na trawniku Inspekcji Transportu Drogowego.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.373667,
+        "longitude": 18.6038
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-504",
+      "name": "Dąb szypułkowy – Wrzeszcz",
+      "description": "Pomnik przyrody nr 504. Trauguta 92 – w pobliżu ZKPIG nr 17, przy boisku (skraj lasu bukowego).",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.371333,
+        "longitude": 18.609017
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-505",
+      "name": "Świerk pospolity – Oliwa",
+      "description": "Pomnik przyrody nr 505. Polanki 117 – przy boisku.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.393183,
+        "longitude": 18.5635
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-535",
+      "name": "Sosna pospolita – Oliwa",
+      "description": "Pomnik przyrody nr 535. Czyżewskiego 20 – przy krawędzi jezdni.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.417167,
+        "longitude": 18.5589
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-541",
+      "name": "Topola biała – Oliwa",
+      "description": "Pomnik przyrody nr 541. Czyżewskiego – przy krawędzi jezdni naprzeciw pawilonu handlowego.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.416283,
+        "longitude": 18.558433
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-546",
+      "name": "Kasztanowiec biały – Oliwa",
+      "description": "Pomnik przyrody nr 546. Czyżewskiego 22 i 24 – przy krawędzi jezdni naprzeciw ww. budynków.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.417717,
+        "longitude": 18.559333
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-548",
+      "name": "Topola biała – Łostowice",
+      "description": "Pomnik przyrody nr 548. Wielkopolska – nad stawem, trzecie drzewo od strony zachodniej.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.315367,
+        "longitude": 18.59095
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-550",
+      "name": "Dąb szypułkowy – Łostowice",
+      "description": "Pomnik przyrody nr 550. Wielkopolska 16 – na poboczu, naprzeciw ww. budynku.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.316967,
+        "longitude": 18.590517
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-551",
+      "name": "Dąb szypułkowy – Łostowice",
+      "description": "Pomnik przyrody nr 551. Niepołomnicka 8 – u podnóża wzniesienia, naprzeciw ww. budynku.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.316967,
+        "longitude": 18.590517
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-558",
+      "name": "Jodła jednobarwna – Oliwa",
+      "description": "Pomnik przyrody nr 558. Polanki 117 – w odległości 5 m od trafostacji na terenie parku szpitalnego.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.3928,
+        "longitude": 18.566583
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-572",
+      "name": "Głaz narzutowy – Wrzeszcz",
+      "description": "Pomnik przyrody nr 572. Kręta 51 – na skraju skwerku naprzeciw nr 51.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.365733,
+        "longitude": 18.61455
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-574",
+      "name": "Buk pospolity – Oliwa",
+      "description": "Pomnik przyrody nr 574. Polanki 117 – w pobliżu warsztatu elektr. na terenie parku (przy dworku).",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.393183,
+        "longitude": 18.5635
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-575",
+      "name": "Buk pospolity odm. czerwonolistna – Wrzeszcz",
+      "description": "Pomnik przyrody nr 575. Jesionowa 6A – na terenie posesji przy garażu.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.380034,
+        "longitude": 18.597208
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-576",
+      "name": "Wiąz z kwitnącym bluszczem – Oliwa",
+      "description": "Pomnik przyrody nr 576. Opacka 8 – Park Oliwski im. A. Mickiewicza.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.411667,
+        "longitude": 18.56065
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-577",
+      "name": "Buk pospolity – Wrzeszcz",
+      "description": "Pomnik przyrody nr 577. Wassowskiego – na skarpie powyżej tej ulicy.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.374333,
+        "longitude": 18.60865
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-578",
+      "name": "Kasztan jadalny – Oliwa",
+      "description": "Pomnik przyrody nr 578. Polanki 19 – w ogrodzie od strony ulicy.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.403933,
+        "longitude": 18.560567
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-579",
+      "name": "Klon jawor – Osowa",
+      "description": "Pomnik przyrody nr 579. Galaktyczna – przy ogrodzeniu nieruchomości nr 29, w chodniku.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.42615,
+        "longitude": 18.486
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-580",
+      "name": "Grusza pospolita – Osowa",
+      "description": "Pomnik przyrody nr 580. Galaktyczna – po prawej stronie drogi prowadzącej do osady Owczarnia.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.426367,
+        "longitude": 18.48595
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-582",
+      "name": "Buk pospolity odm. czerwonolistna – Oliwa",
+      "description": "Pomnik przyrody nr 582. Czyżewskiego 26 – w zabytkowym parku (po prawej stronie ścieżki).",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.420983,
+        "longitude": 18.560867
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-584",
+      "name": "Klon jawor – Oliwa",
+      "description": "Pomnik przyrody nr 584. Czyżewskiego 26 – w zabytkowym parku (przy ogrodzeniu parku).",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.420917,
+        "longitude": 18.56085
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-585",
+      "name": "Dąb szypułkowy – Oliwa",
+      "description": "Pomnik przyrody nr 585. Czyżewskiego 26 – w zabytkowym parku (po prawej stronie boiska).",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.4201,
+        "longitude": 18.5603
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-586",
+      "name": "Dąb czerwony – Oliwa",
+      "description": "Pomnik przyrody nr 586. Czyżewskiego 26 – w zabytkowym parku (po lewej stronie boiska, przy ogrodzeniu).",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.420033,
+        "longitude": 18.560267
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-587",
+      "name": "Buk pospolity – Oliwa",
+      "description": "Pomnik przyrody nr 587. Czyżewskiego 26 – w zabytkowym parku (po lewej stronie boiska).",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.420083,
+        "longitude": 18.560283
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-599",
+      "name": "Buk pospolity odm. czerwonolistna – Oliwa",
+      "description": "Pomnik przyrody nr 599. Orkana 10 – na posesji za domem.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.402467,
+        "longitude": 18.562817
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-600",
+      "name": "Buk pospolity odm. czerwonolistna – Wrzeszcz",
+      "description": "Pomnik przyrody nr 600. Al. Zwycięstwa – park im. Steffensa przy hali sportowej PG od strony torów.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.37025,
+        "longitude": 18.63295
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-601",
+      "name": "Dąb szypułkowy – Wrzeszcz",
+      "description": "Pomnik przyrody nr 601. Hallera 14 – przy Centrum Edukacji Nauczycieli.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.377433,
+        "longitude": 18.622433
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-739",
+      "name": "Głaz narzutowy – Oliwa",
+      "description": "Pomnik przyrody nr 739. Leśnictwo Renuszewo, oddz. 112 b – Leży w wykopie na zboczu, ok. 20 m na wschód od Polanki.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.3958,
+        "longitude": 18.511633
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-749",
+      "name": "Jesion wyniosły – Śródmieście",
+      "description": "Pomnik przyrody nr 749. Targ Rakowy – na zapleczu (parkingu) budynku Poczta Polska, Telegraf.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.3506,
+        "longitude": 18.643483
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-750",
+      "name": "Kasztanowiec zwyczajny – Śródmieście",
+      "description": "Pomnik przyrody nr 750. Targ Sienny – przy kanale Raduni, obok szafki elektrycznej..",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.34965,
+        "longitude": 18.644383
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-751",
+      "name": "Sofora chińska – Śródmieście",
+      "description": "Pomnik przyrody nr 751. Al. Zwycięstwa – park im. Steffensa.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.363733,
+        "longitude": 18.640183
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-752",
+      "name": "Świerk pospolity – Oliwa",
+      "description": "Pomnik przyrody nr 752. Bytowska – przy potoku obok zabytkowej Kuźni Wodnej.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.403967,
+        "longitude": 18.536333
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-753",
+      "name": "Brzoza brodawkowata – Oliwa",
+      "description": "Pomnik przyrody nr 753. Bytowska – ok. 700 m na południe od zabytkowej Kuźni Wodnej.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.401,
+        "longitude": 18.53685
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-755",
+      "name": "Buk pospolity odm. czerwonolistna – Wrzeszcz",
+      "description": "Pomnik przyrody nr 755. Do Studzienki 37 – na terenie posesji.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.372317,
+        "longitude": 18.610383
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-806",
+      "name": "Głaz narzutowy – Wrzeszcz",
+      "description": "Pomnik przyrody nr 806. Leśnictwo Matemblewo, oddz.126 f.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.390133,
+        "longitude": 18.505467
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-807",
+      "name": "Głaz narzutowy – Wrzeszcz",
+      "description": "Pomnik przyrody nr 807. Leśnictwo Matemblewo, oddz. 128 c.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.388483,
+        "longitude": 18.494483
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-808",
+      "name": "Głaz narzutowy \"Głaz Borkowskiego\" – Wrzeszcz",
+      "description": "Pomnik przyrody nr 808. Lasy Komunalne, oddz. 37 k – na granicy z oddz. 38, na skarpie na skrzyżowaniu ścieżek.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.3823,
+        "longitude": 18.57005
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-820",
+      "name": "Lipa drobnolistna – Wrzeszcz",
+      "description": "Pomnik przyrody nr 820. Traugutta 11.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.368417,
+        "longitude": 18.62805
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-821",
+      "name": "Miłorząb dwuklapowy – Wrzeszcz",
+      "description": "Pomnik przyrody nr 821. Al. Zwycięstwa – park im. Steffensa.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.364117,
+        "longitude": 18.639217
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-822",
+      "name": "Dąb czerwony – Wrzeszcz",
+      "description": "Pomnik przyrody nr 822. Al. Zwycięstwa – park im. Steffensa.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.364617,
+        "longitude": 18.639283
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-823",
+      "name": "Kasztanowiec biały – Wrzeszcz",
+      "description": "Pomnik przyrody nr 823. Al. Zwycięstwa – park im. Steffensa.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.363,
+        "longitude": 18.6414
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-824",
+      "name": "Kasztanowiec biały – Wrzeszcz",
+      "description": "Pomnik przyrody nr 824. Al. Zwycięstwa – park im. Steffensa (przy Al. Zwycięstwa we wschodniej częsci parku).",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.364633,
+        "longitude": 18.64105
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-825",
+      "name": "Platan klonolistny – Wrzeszcz",
+      "description": "Pomnik przyrody nr 825. Al. Zwycięstwa – park im. Steffensa - w pobliżu chodnika prz Al. Zwycięstwa.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.364633,
+        "longitude": 18.64105
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-826",
+      "name": "Kasztanowiec biały – Wrzeszcz",
+      "description": "Pomnik przyrody nr 826. Al. Zwycięstwa – park im. Steffensa.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.3632,
+        "longitude": 18.64075
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-827",
+      "name": "Lipa drobnolistna – Śródmieście",
+      "description": "Pomnik przyrody nr 827. 3 Maja – nad torami kolejowymi naprzeciw parkingu obok Urzędu Miasta.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.349883,
+        "longitude": 18.642
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-830",
+      "name": "Cyprysik Lawsona – Oliwa",
+      "description": "Pomnik przyrody nr 830. Opacka 8 – Park Oliwski im. A. Mickiewicza.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.4124,
+        "longitude": 18.56035
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-831",
+      "name": "Magnolia drzewiasta – Oliwa",
+      "description": "Pomnik przyrody nr 831. Opacka 8 – Park Oliwski im. A. Mickiewicza.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.409783,
+        "longitude": 18.560033
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-832",
+      "name": "Żywotnik olbrzymi – Oliwa",
+      "description": "Pomnik przyrody nr 832. Opacka 8 – Park Oliwski im. A. Mickiewicza.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.410917,
+        "longitude": 18.559717
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-833",
+      "name": "Miłorząb dwuklapowy – Oliwa",
+      "description": "Pomnik przyrody nr 833. Opacka 8 – Park Oliwski im. A. Mickiewicza.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.411783,
+        "longitude": 18.5615
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-834",
+      "name": "Modrzew europejski – Oliwa",
+      "description": "Pomnik przyrody nr 834. Opacka 8 – Park Oliwski im. A. Mickiewicza.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.411817,
+        "longitude": 18.5614
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-835",
+      "name": "Sosna wejmutka – Oliwa",
+      "description": "Pomnik przyrody nr 835. Opacka 8 – Park Oliwski im. A. Mickiewicza.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.411817,
+        "longitude": 18.5614
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-837",
+      "name": "Magnolia drzewiasta – Oliwa",
+      "description": "Pomnik przyrody nr 837. Opacka 8 – Park Oliwski im. A. Mickiewicza.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.411533,
+        "longitude": 18.559533
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-838",
+      "name": "Grujecznik japoński – Oliwa",
+      "description": "Pomnik przyrody nr 838. Opacka 8 – Park Oliwski im. A. Mickiewicza (na północ od pałacu).",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.411683,
+        "longitude": 18.560267
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-839",
+      "name": "Sosna pospolita – Wrzeszcz",
+      "description": "Pomnik przyrody nr 839. Leśnictwo Matemblewo, oddz. 125 f – ok. 30 m od drogi.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.38495,
+        "longitude": 18.51915
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-840",
+      "name": "Sosna pospolita – Wrzeszcz",
+      "description": "Pomnik przyrody nr 840. Leśnictwo Matemblewo, oddz. 127 f – 30 m od drogi leśnej.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.393917,
+        "longitude": 18.503183
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-841",
+      "name": "Świerk pospolity – Wrzeszcz",
+      "description": "Pomnik przyrody nr 841. Leśnictwo Matemblewo, oddz. 126 f.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.3916,
+        "longitude": 18.507583
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-843",
+      "name": "Daglezja zielona – Oliwa",
+      "description": "Pomnik przyrody nr 843. Leśnictwo Renuszewo, oddz. 112 a.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.395833,
+        "longitude": 18.515817
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-844",
+      "name": "Sosna pospolita – Oliwa",
+      "description": "Pomnik przyrody nr 844. Leśnictwo Renuszewo, oddz. 111 i – rośnie na krawędzi drogi.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.391233,
+        "longitude": 18.520333
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-874",
+      "name": "Miłorząb dwuklapowy – Śródmieście",
+      "description": "Pomnik przyrody nr 874. Hucisko – Wały Jagiellońskie, Targ Rakowy - na skwerze.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.350917,
+        "longitude": 18.64535
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-922",
+      "name": "Sosna pospolita – Wrzeszcz",
+      "description": "Pomnik przyrody nr 922. Leśnictwo Matemblewo, oddz. 155 f.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.364317,
+        "longitude": 18.536167
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-923",
+      "name": "Sosna pospolita – Wrzeszcz",
+      "description": "Pomnik przyrody nr 923. Leśnictwo Matemblewo, oddz. 144 b.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.3788,
+        "longitude": 18.540333
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-925",
+      "name": "Buk pospolity – Wrzeszcz",
+      "description": "Pomnik przyrody nr 925. Leśnictwo Matemblewo, oddz. 147 a.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.378583,
+        "longitude": 18.55115
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-979",
+      "name": "Buk pospolity odm. czerwonolistna – Orunia",
+      "description": "Pomnik przyrody nr 979. Urocza 4 – na terenie posesji, w ogrodzie..",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.321667,
+        "longitude": 18.637633
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-1046",
+      "name": "Dąb szypułkowy – Orunia",
+      "description": "Pomnik przyrody nr 1046. Nowiny – 150 m od klubu w parku.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.322483,
+        "longitude": 18.630067
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-1048",
+      "name": "Dąb szypułkowy – Morena",
+      "description": "Pomnik przyrody nr 1048. Rakoczego – róg ul. Piecewskiej, przy pasach przejściowych przy Bulońskiej.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.358283,
+        "longitude": 18.5802
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-1049",
+      "name": "Jesion wyniosły – Śródmieście",
+      "description": "Pomnik przyrody nr 1049. 3 Maja – na parkingu przy Urzędzie Pracy.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.354183,
+        "longitude": 18.642183
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-1050",
+      "name": "Wierzba biała – Wrzeszcz",
+      "description": "Pomnik przyrody nr 1050. Mierosławskiego – róg ul. Kubacza.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.380567,
+        "longitude": 18.6199
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-1059",
+      "name": "Dąb szypułkowy – Oliwa",
+      "description": "Pomnik przyrody nr 1059. Leśnictwo Gołębniewo, oddz. 70 a.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.42455,
+        "longitude": 18.502467
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-1060",
+      "name": "Dąb szypułkowy – Oliwa",
+      "description": "Pomnik przyrody nr 1060. Leśnictwo Matemblewo, oddz. 127 f.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.389983,
+        "longitude": 18.504133
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-1061",
+      "name": "Dąb szypułkowy – Oliwa",
+      "description": "Pomnik przyrody nr 1061. Leśnictwo Matemblewo, oddz. 125g/f.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.390833,
+        "longitude": 18.520567
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-1062",
+      "name": "Lipa drobnolistna – Oliwa",
+      "description": "Pomnik przyrody nr 1062. Leśnictwo Matemblewo, oddz. 125g/m/f – na krawędzi lasu..",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.391,
+        "longitude": 18.522183
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-1066",
+      "name": "Buk pospolity – Oliwa",
+      "description": "Pomnik przyrody nr 1066. Bytowska 5 – (pomiedzy drogą a stawem, za wjazdem do posesji).",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.39105,
+        "longitude": 18.504833
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-1077",
+      "name": "Pomnik powierzchniowy (podgrzybek pasożytrniczy) – Oliwa",
+      "description": "Pomnik przyrody nr 1077. Leśnictwo Matemblewo, oddz. 123 h i 130 d.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.3855,
+        "longitude": 18.53395
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-1094",
+      "name": "Wierzba biała – Oliwa",
+      "description": "Pomnik przyrody nr 1094. Kupały - Subisława – zieleniec (przy drodze na zakręcie).",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.415317,
+        "longitude": 18.573083
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-1095",
+      "name": "Wierzba biała – Oliwa",
+      "description": "Pomnik przyrody nr 1095. Kupały - Subisława – zieleniec (nad stawem).",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.415467,
+        "longitude": 18.574233
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-1096",
+      "name": "Wierzba biała – Oliwa",
+      "description": "Pomnik przyrody nr 1096. Kupały - Subisława – zieleniec (nad stawem).",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.415467,
+        "longitude": 18.574233
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-1097",
+      "name": "Orzech włoski – Przymorze",
+      "description": "Pomnik przyrody nr 1097. Czerwony Dwór 10/1.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.410883,
+        "longitude": 18.580733
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-1098",
+      "name": "Lipa drobnolistna – Orunia",
+      "description": "Pomnik przyrody nr 1098. Nowiny – Park Oruński.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.32295,
+        "longitude": 18.628117
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-1099",
+      "name": "Buk pospolity – Orunia",
+      "description": "Pomnik przyrody nr 1099. Nowiny – Park Oruński.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.32265,
+        "longitude": 18.625967
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-1101",
+      "name": "Dąb szypułkowy – Orunia",
+      "description": "Pomnik przyrody nr 1101. Nowiny – Park Oruński.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.311956,
+        "longitude": 18.628752
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-1133",
+      "name": "Głaz narzutowy – Orunia",
+      "description": "Pomnik przyrody nr 1133. Nowiny – Park Oruński.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.3215,
+        "longitude": 18.6257
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-1940",
+      "name": "Topola biała – Wisłoujście",
+      "description": "Pomnik przyrody nr 1940. Stara Twierdza.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.394633,
+        "longitude": 18.678233
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-1953",
+      "name": "Dąb szypułkowy – Śródmieście",
+      "description": "Pomnik przyrody nr 1953. 3 Maja – na terenie Parku Kulturowego (na wysokości ul. Płowce).",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.354533,
+        "longitude": 18.634983
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-1954",
+      "name": "Grab pospolity – Śródmieście",
+      "description": "Pomnik przyrody nr 1954. 3 Maja – na terenie Parku Kulturowego.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.35475,
+        "longitude": 18.635567
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-1955",
+      "name": "Jesion wyniosły – Śródmieście",
+      "description": "Pomnik przyrody nr 1955. 3 Maja – na terenie Parku Kulturowego.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.3569,
+        "longitude": 18.641217
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-1956",
+      "name": "Kasztanowiec zwyczajny – Śródmieście",
+      "description": "Pomnik przyrody nr 1956. 3 Maja – na terenie Parku Kulturowego - na terenie użytku ekologicznego.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.356817,
+        "longitude": 18.6419
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-1957",
+      "name": "Kasztanowiec zwyczajny – Śródmieście",
+      "description": "Pomnik przyrody nr 1957. 3 Maja – na terenie Parku Kulturowego.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.35445,
+        "longitude": 18.63515
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-1958",
+      "name": "Kasztanowiec zwyczajny – Śródmieście",
+      "description": "Pomnik przyrody nr 1958. 3 Maja – na terenie Parku Kulturowego - przy placu zabaw.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.354017,
+        "longitude": 18.634883
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-1959",
+      "name": "Kasztanowiec zwyczajny – Śródmieście",
+      "description": "Pomnik przyrody nr 1959. 3 Maja – na terenie Parku Kulturowego..",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.35425,
+        "longitude": 18.635333
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-1960",
+      "name": "Klon jawor – Śródmieście",
+      "description": "Pomnik przyrody nr 1960. 3 Maja – na terenie Parku Kulturowego (za stawem od ul. 3 maja).",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.352367,
+        "longitude": 18.6372
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-1961",
+      "name": "Klon jawor – Śródmieście",
+      "description": "Pomnik przyrody nr 1961. 3 Maja – na terenie Parku Kulturowego (za stawem os ul. 3 Maja).",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.3523,
+        "longitude": 18.637633
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-1962",
+      "name": "Brzoza brodawkowata – Oliwa",
+      "description": "Pomnik przyrody nr 1962. Leśnictwo Renuszewo, oddz. 102 j – w odległości ok. 50 m od drogi w kierunku potoku Oliwskiego.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.397067,
+        "longitude": 18.52625
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-1963",
+      "name": "Buk pospolity – Oliwa",
+      "description": "Pomnik przyrody nr 1963. Leśnictwo Renuszewo, oddz. 119 a – przy drodze.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.3939,
+        "longitude": 18.536883
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-1965",
+      "name": "Daglezja zielona – Oliwa",
+      "description": "Pomnik przyrody nr 1965. Leśnictwo Matemblewo, oddz. 122 c. – w odległości 30 m od drogi.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.390517,
+        "longitude": 18.538433
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-1968",
+      "name": "Wiąz szypułkowy – Siedlce",
+      "description": "Pomnik przyrody nr 1968. Pana Tadeusza 102.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.345283,
+        "longitude": 18.607767
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-1-2011",
+      "name": "Dąb szypułkowy – Kokoszki",
+      "description": "Pomnik przyrody nr 1-2011. Smęgorzyńska.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.349304,
+        "longitude": 18.478578
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-2-2016",
+      "name": "Topola biała – Chełm",
+      "description": "Pomnik przyrody nr 2-2016. Kolonia Studentów.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.345261,
+        "longitude": 18.635065
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-3-2017",
+      "name": "Jesion wyniosły – Siedlce",
+      "description": "Pomnik przyrody nr 3-2017. Malczewskiego 77 – na zapleczu budynku.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.378586,
+        "longitude": 18.610281
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-4-2018",
+      "name": "Dąb szypułkowy – Wrzeszcz",
+      "description": "Pomnik przyrody nr 4-2018. Konopnickiej 5 i 7 – na granicy działek.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.378622,
+        "longitude": 18.610328
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-5-2018",
+      "name": "Buk pospolity – Kiełpino",
+      "description": "Pomnik przyrody nr 5-2018. Leśnictwo Otomin, oddz. 20c – przy ścieżce, na działce leśnej pomiędzy ul. Gostyńska/Goplańska.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.340833,
+        "longitude": 18.492778
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-6-2018",
+      "name": "Dąb szypułkowy – Orunia",
+      "description": "Pomnik przyrody nr 6-2018. Park Oruński – przy placu zabaw.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.321111,
+        "longitude": 18.627778
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-7-2018",
+      "name": "Buk pospolity odm. czerwonolistna – Śródmieście",
+      "description": "Pomnik przyrody nr 7-2018. Menonitów 2A – na skarpie, w sąsiedztwie ogrodzenia Zboru Kościoła Zielonoświątkowego, w pasie wydzielenia Kanału Raduni.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.346694,
+        "longitude": 18.643361
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-8-2018",
+      "name": "Buk pospolity odm. czerwonolistna – Oliwa",
+      "description": "Pomnik przyrody nr 8-2018. Beniowskiego 51A – w ogrodzie przydomowym.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.414102,
+        "longitude": 18.575176
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-9-2018",
+      "name": "Buk pospolity odm. czerwonolistna – Orunia",
+      "description": "Pomnik przyrody nr 9-2018. Gościnna 4 – teren nieużytkowanego ogrodu, za szkołą muzyczną.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.322061,
+        "longitude": 18.631527
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-10-2018",
+      "name": "Buk pospolity – Chełm",
+      "description": "Pomnik przyrody nr 10-2018. Zielonogórska 4 – na terenie obiektu sportowego, przy siedzibie GOS.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.3425,
+        "longitude": 18.634167
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-11-2018",
+      "name": "Jesion wyniosły – Śródmieście",
+      "description": "Pomnik przyrody nr 11-2018. Łąkowa 35/38 – na podwórku, wnętrze dawnej Fabryki Karabinów.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.341161,
+        "longitude": 18.661373
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-12-2018",
+      "name": "Platan klonolistny – Wrzeszcz",
+      "description": "Pomnik przyrody nr 12-2018. Grunwaldzka 18 – obok budynku zabytkowej willi.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.374959,
+        "longitude": 18.617468
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-13-2018",
+      "name": "Buk pospolity odm. czerwonolistna – Oliwa",
+      "description": "Pomnik przyrody nr 13-2018. Liczmańskiego 5 – od strony ulicy.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.407205,
+        "longitude": 18.554279
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-14-2018",
+      "name": "Buk pospolity odm. czerwonolistna – Oliwa",
+      "description": "Pomnik przyrody nr 14-2018. Liczmańskiego 6 – od strony ulicy.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.4071,
+        "longitude": 18.553518
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-1964/1",
+      "name": "Jodła pospolita (2 szt.) – Oliwa",
+      "description": "Pomnik przyrody nr 1964/1. Leśnictwo Renuszewo, oddz. 97 a.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.406667,
+        "longitude": 18.504783
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-1966/1",
+      "name": "Grupa drzew (2 szt.) – Wrzeszcz",
+      "description": "Pomnik przyrody nr 1966/1. Zbyszka z Bogdańca 2.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.383717,
+        "longitude": 18.6182
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-1967/1",
+      "name": "Lipa drobnolistna (4 szt.) – Rębiechowo",
+      "description": "Pomnik przyrody nr 1967/1. Astronautów – pas drogowy przez las.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.379433,
+        "longitude": 18.497083
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-1047/1",
+      "name": "Buk pospolity odm. czerwonolistna (2 szt.) – Orunia",
+      "description": "Pomnik przyrody nr 1047/1. Nowiny 2 – na zieleńcu przed przedszkolem nr 9.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.321883,
+        "longitude": 18.62905
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-1058/1",
+      "name": "Choina kanadyjska (2 szt.) – Oliwa",
+      "description": "Pomnik przyrody nr 1058/1. Leśnictwo Renuszewo, oddz. 114 a.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.40055,
+        "longitude": 18.53695
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-1064/1",
+      "name": "Daglezja zielona (2 szt.) – Oliwa",
+      "description": "Pomnik przyrody nr 1064/1. Leśnictwo Matemblewo, oddz. 116 h.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.389233,
+        "longitude": 18.5324
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-1065/1",
+      "name": "Cyprysik Lawsona (6 szt.) – Oliwa",
+      "description": "Pomnik przyrody nr 1065/1. Leśnictwo Matemblewo, oddz. 117 c.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.389333,
+        "longitude": 18.5287
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-1100/1",
+      "name": "Buk pospolity (2 szt.) – Orunia",
+      "description": "Pomnik przyrody nr 1100/1. Nowiny – Park Oruński (pomiędzy stawem a potokiem, przy mostku).",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.321767,
+        "longitude": 18.62415
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-1102/1",
+      "name": "Wierzba biała (2 szt.) – Orunia",
+      "description": "Pomnik przyrody nr 1102/1. Diamentowa 6 – pomiędzy blokami na zieleńcu.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.32695,
+        "longitude": 18.6296
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-1103/1",
+      "name": "Cyprysik groszkowy (5 szt.) – Oliwa",
+      "description": "Pomnik przyrody nr 1103/1. Tetmajera 7 – w ogrodzie przy domu.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.327067,
+        "longitude": 18.629667
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-123/1",
+      "name": "Cis pospolity (2 szt.) – Wrzeszcz",
+      "description": "Pomnik przyrody nr 123/1. Grunwaldzka 49/51 – w podwórzu przy wejściu do budynku.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.37675,
+        "longitude": 18.612283
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-206/1",
+      "name": "Dąb szypułkowy (3 szt.) – Oliwa",
+      "description": "Pomnik przyrody nr 206/1. Lasy Komunalne, – w lesie przy przedłużeniu ul. Abrahama.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.386867,
+        "longitude": 18.5538
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-300/1",
+      "name": "Lipa drobnolistna (2 szt.) – Oliwa",
+      "description": "Pomnik przyrody nr 300/1. Abrahama 28 – w ogrodzie.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.3884,
+        "longitude": 18.566667
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-301/01",
+      "name": "Grupa drzew (40 szt.) – Oliwa",
+      "description": "Pomnik przyrody nr 301/01. Polanki 119 – w obrębie Senatorium Przeciwgruźlicznego dla dzieci.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.39585,
+        "longitude": 18.56245
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-302/1",
+      "name": "Dąb szypułkowy (4 szt.) – Oliwa",
+      "description": "Pomnik przyrody nr 302/1. Lasy Komunalne, oddz. 34 h – ok. 3 km idąc niebieskim szlakiem od ul. Abrahama.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.3859,
+        "longitude": 18.5576
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-303/1",
+      "name": "Grupa drzew (2 szt.) – Lipce",
+      "description": "Pomnik przyrody nr 303/1. Przystanek kolejowy – po lewej stronie od mostu, nad Radunią, na wzgórzu, skraj lasu.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.302017,
+        "longitude": 18.6297
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-388/1",
+      "name": "Buk pospolity (2 szt.) – Oliwa",
+      "description": "Pomnik przyrody nr 388/1. Polanki 117 – za szpitalem przy pałacu.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.392283,
+        "longitude": 18.563367
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-391/1",
+      "name": "Modrzew europejski (3 szt.) – Oliwa",
+      "description": "Pomnik przyrody nr 391/1. Polanki 117 – za szpitalem przy pałacu.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.393067,
+        "longitude": 18.564033
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-393/1",
+      "name": "Świerk pospolity (3 szt.) – Oliwa",
+      "description": "Pomnik przyrody nr 393/1. Polanki 117 – za szpitalem przy pałacu.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.392267,
+        "longitude": 18.56375
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-424/1",
+      "name": "Dąb szypułkowy (3 szt.) – Wrzeszcz",
+      "description": "Pomnik przyrody nr 424/1. Lasy Komunalne, oddz. 36 i.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.38665,
+        "longitude": 18.554217
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-427/1",
+      "name": "Buk pospolity (2 szt.) – Wrzeszcz",
+      "description": "Pomnik przyrody nr 427/1. Lasy Komunalne, oddz. 47 a – na skraju lasu obok kortu tenisowego (dojscie wzdłuż budynku 7).",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.372733,
+        "longitude": 18.604167
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-547/1",
+      "name": "Sosna pospolita (3 szt.) – Oliwa",
+      "description": "Pomnik przyrody nr 547/1. Czyżewskiego – na zboczu skarpy na terenie AWF (przy ogrodzeniu kortów).",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.41605,
+        "longitude": 18.55885
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-559/1",
+      "name": "Sosna czarna (2 szt.) – Oliwa",
+      "description": "Pomnik przyrody nr 559/1. Polanki 125 – Leśnictwo Renuszewo oddz. 90 f: na krawędzi skarpy.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.405183,
+        "longitude": 18.556767
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-581/1",
+      "name": "Cyprysik groszkowy odm. szpilkowata (2 szt.) – Oliwa",
+      "description": "Pomnik przyrody nr 581/1. Czyżewskiego – w zabytkowym parku przed Centralną Bibl. AWF.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.419583,
+        "longitude": 18.560067
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-583/1",
+      "name": "Buk pospolity odm. czerwonolistna (2 szt.) – Oliwa",
+      "description": "Pomnik przyrody nr 583/1. Czyżewskiego 26 – w zabytkowym parku (po prawej stronie ścieżki).",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.42045,
+        "longitude": 18.560567
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-754/1",
+      "name": "Topola biała (2 szt.) – Brzeźno",
+      "description": "Pomnik przyrody nr 754/1. Południowa / Puławskiego – na skwerku (20m od skrzyżowania) przy ścieżce rowerowej.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.408233,
+        "longitude": 18.6374
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-829/1",
+      "name": "Grupa drzew (5 szt.) – Oliwa",
+      "description": "Pomnik przyrody nr 829/1. Grunwaldzka 529 – przy Stawie Młyńskim.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.4121,
+        "longitude": 18.56725
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-836/1",
+      "name": "Grupa drzew (3 szt.) – Oliwa",
+      "description": "Pomnik przyrody nr 836/1. Opacka 8 – Park Oliwski im. A. Mickiewicza.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.411517,
+        "longitude": 18.5614
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "pomnik-978/1",
+      "name": "Grupa drzew (8 szt.) – Oliwa",
+      "description": "Pomnik przyrody nr 978/1. Liczmańskiego 9 – w ogrodzie od strony podwórka.",
+      "category": "NATURE",
+      "coordinates": {
+        "latitude": 54.406633,
+        "longitude": 18.551417
+      },
+      "xpReward": 10,
+      "createdAt": "2026-12-10T00:00:00.000Z"
+    }
+  ]
+}
